@@ -1,0 +1,245 @@
+:root {
+    --background: #1a1a2e;
+    --color: #ffffff;
+    --primary-color: #0f3460;
+    --accent-color: #e94560;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: var(--background);
+    color: var(--color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: var(--color);
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.login-container {
+    position: relative;
+    width: 360px;
+}
+
+.form-container {
+    position: relative;
+    padding: 2.5rem 2rem;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    z-index: 1;
+}
+
+.form-container h1 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    font-size: 2.2rem;
+    letter-spacing: 2px;
+    opacity: 0.9;
+}
+
+.error-msg {
+    color: #ff4d4d;
+    font-size: 13px;
+    text-align: center;
+    background: rgba(255, 0, 0, 0.1);
+    padding: 8px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.form-container form input {
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    outline: none;
+    background: rgba(255, 255, 255, 0.08);
+    color: var(--color);
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.form-container form input:focus {
+    background: rgba(255, 255, 255, 0.15);
+    border-color: var(--primary-color);
+    box-shadow: 0 0 15px rgba(15, 52, 96, 0.3);
+}
+
+.form-container form button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 8px;
+    background: var(--primary-color);
+    color: var(--color);
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.form-container form button:hover {
+    background: #16467e;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(15, 52, 96, 0.4);
+}
+
+.register-forget {
+    display: flex;
+    justify-content: center;
+    margin-top: 1.5rem;
+    font-size: 13px;
+    opacity: 0.7;
+}
+
+.register-forget a:hover {
+    text-decoration: underline;
+    opacity: 1;
+}
+
+.back-to-index {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.btn-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    padding: 8px 16px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 50px;
+    transition: all 0.3s ease;
+    opacity: 0.6;
+}
+
+.btn-back:hover {
+    opacity: 1;
+    background: rgba(255, 255, 255, 0.1);
+    transform: translateX(-5px);
+}
+
+.btn-back .arrow {
+    transition: transform 0.3s ease;
+}
+
+.btn-back:hover .arrow {
+    transform: translateX(-3px);
+}
+
+.circle {
+    position: absolute;
+    width: 10rem;
+    height: 10rem;
+    border-radius: 50%;
+    background: linear-gradient(45deg, var(--primary-color), #4e085f);
+    z-index: -1;
+    filter: blur(10px);
+}
+
+.circle-one {
+    top: -50px;
+    left: -50px;
+}
+
+.circle-two {
+    bottom: -50px;
+    right: -50px;
+}
+
+.illustration {
+    position: absolute;
+    top: -15%;
+    right: -10px;
+    width: 80%;
+    pointer-events: none;
+    filter: drop-shadow(0 10px 15px rgba(0, 0, 0, 0.5));
+}
+
+.opacity {
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.theme-btn-container {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 8px 12px;
+    border-radius: 50px;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    display: flex;
+    gap: 8px;
+    z-index: 1000;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.theme-btn {
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    cursor: pointer;
+    border: 2px solid rgba(255, 255, 255, 0.5);
+    transition: transform 0.2s, border-color 0.2s;
+    flex-shrink: 0;
+}
+
+.theme-btn:hover {
+    transform: scale(1.2);
+    border-color: #fff;
+}
+
+@media (max-width: 480px) {
+    .theme-btn-container {
+        bottom: 15px;
+        right: 50%;
+        transform: translateX(50%);
+        padding: 10px 15px;
+        background: rgba(0, 0, 0, 0.3);
+        gap: 12px;
+    }
+
+    .theme-btn {
+        width: 30px;
+        height: 30px;
+    }
+}
